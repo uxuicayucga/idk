@@ -1,0 +1,9 @@
+name: SuperPower
+version: 1.0
+main: com.example.superpower.SuperPowerPlugin
+api-version: '1.21'
+description: Everyone gets a super power after 24 minutes. Kill a player to steal theirs.
+commands:
+  power:
+    description: Show your super power and time left
+    usage: /power
